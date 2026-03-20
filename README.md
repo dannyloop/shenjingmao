@@ -76,6 +76,11 @@ npx serve .
 | 构建 | 无（零构建） |
 | 总大小 | ~1.6 MB（含 Phaser 库） |
 
+## 参考资料
+
+- 博客教程：[用HTML5实现围住神经猫游戏](https://www.cnblogs.com/SheilaSun/p/4747484.html)
+- 原版源码：[sheila1227/HTML5-GAME-shenjingcat](https://github.com/sheila1227/HTML5-GAME-shenjingcat)
+
 ## 致谢
 
-原版游戏基于 Egret 2.0 引擎开发，本项目为 Phaser 3 学习用途的复刻重写。
+原版游戏基于 Egret 2.0 引擎开发（by [SheilaSun](https://github.com/sheila1227)），本项目为 Phaser 3 学习用途的复刻重写。
